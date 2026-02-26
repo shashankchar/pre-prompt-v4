@@ -1,0 +1,155 @@
+2026-02-24 22:27:40,075 [INFO] main: Starting text automation app
+2026-02-24 22:27:40,084 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:27:40,158 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:27:40,158 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:27:40,159 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:27:40,160 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:27:40,160 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:27:40,192 [INFO] tray_app: Tray app started
+2026-02-24 22:28:37,262 [INFO] main: Starting text automation app
+2026-02-24 22:28:37,263 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:28:37,331 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:28:37,333 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:28:37,333 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:28:37,333 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:28:37,334 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:28:37,339 [INFO] tray_app: Tray app started
+2026-02-24 22:29:09,785 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:29:11,029 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:29:15,661 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:29:17,003 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:29:25,261 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:29:26,256 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:29:29,761 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:29:30,836 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:34:14,942 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:34:15,972 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:34:16,551 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:34:16,551 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:34:16,552 [WARNING] keyboard_listener: Could not register shortcut 'ctrl/*  */+alt+d': ("Key 'ctrl/*  */' is not mapped to any known key.", ValueError("Key name 'ctrl/*  */' is not mapped to any known key."))
+2026-02-24 22:36:28,277 [INFO] main: Starting text automation app
+2026-02-24 22:36:28,278 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:36:28,347 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:36:28,347 [WARNING] keyboard_listener: Could not register shortcut 'ctrl/*  */+alt+d': ("Key 'ctrl/*  */' is not mapped to any known key.", ValueError("Key name 'ctrl/*  */' is not mapped to any known key."))
+2026-02-24 22:36:28,348 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:36:28,348 [WARNING] keyboard_listener: Could not register shortcut 'ctrl/*  */+alt+d': ("Key 'ctrl/*  */' is not mapped to any known key.", ValueError("Key name 'ctrl/*  */' is not mapped to any known key."))
+2026-02-24 22:36:28,348 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:36:28,355 [INFO] tray_app: Tray app started
+2026-02-24 22:36:51,531 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:36:52,858 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:36:54,735 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:36:56,022 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:37:03,507 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:37:04,746 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:37:12,931 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:37:14,192 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:37:24,127 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:37:25,472 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:37:52,762 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:37:54,114 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:38:02,406 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:38:03,763 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 22:38:28,442 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:38:28,443 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:38:28,444 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:38:29,446 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:38:29,446 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:38:29,447 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:38:30,449 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:38:30,449 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:38:30,449 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:42:05,032 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:42:06,105 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:50:35,216 [INFO] main: Starting text automation app
+2026-02-24 22:50:35,218 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:50:35,288 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:50:35,289 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:50:35,290 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:50:35,290 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:50:35,290 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:50:35,299 [INFO] tray_app: Tray app started
+2026-02-24 22:51:25,345 [INFO] main: Starting text automation app
+2026-02-24 22:51:25,346 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:51:25,423 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:51:25,424 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:51:25,424 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:51:25,425 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:51:25,425 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:51:25,431 [INFO] tray_app: Tray app started
+2026-02-24 22:52:41,380 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:52:41,380 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:52:42,393 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:52:42,425 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:54:18,491 [INFO] main: Starting text automation app
+2026-02-24 22:54:18,492 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:54:18,569 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:54:18,569 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:54:18,570 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:54:18,571 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:54:18,571 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:54:18,577 [INFO] tray_app: Tray app started
+2026-02-24 22:54:36,180 [INFO] main: Starting text automation app
+2026-02-24 22:54:36,181 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 22:54:36,261 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:54:36,262 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:54:36,262 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 22:54:36,263 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 22:54:36,263 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 22:54:36,271 [INFO] tray_app: Tray app started
+2026-02-24 22:54:47,058 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 22:54:48,097 [INFO] typer_engine: Debug Prompt
+2026-02-24 22:54:51,893 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 22:54:53,192 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 23:04:43,623 [INFO] main: Starting text automation app
+2026-02-24 23:04:43,624 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 23:04:43,691 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:04:43,691 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:04:43,692 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:04:43,692 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:04:43,692 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 23:04:43,712 [INFO] tray_app: Tray app started
+2026-02-24 23:04:45,309 [INFO] main: Starting text automation app
+2026-02-24 23:04:45,310 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 23:04:45,382 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:04:45,383 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:04:45,383 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:04:45,383 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:04:45,383 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 23:04:45,388 [INFO] tray_app: Tray app started
+2026-02-24 23:04:49,601 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 23:04:49,601 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 23:04:50,905 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 23:04:50,926 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 23:05:15,381 [INFO] main: Shutting down
+2026-02-24 23:05:15,381 [INFO] keyboard_listener: Keyboard listener stopped
+2026-02-24 23:05:31,819 [INFO] main: Shutting down
+2026-02-24 23:05:31,819 [INFO] keyboard_listener: Keyboard listener stopped
+2026-02-24 23:05:42,237 [INFO] main: Starting text automation app
+2026-02-24 23:05:42,238 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 23:05:42,305 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:05:42,305 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:05:42,306 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:05:42,306 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:05:42,306 [INFO] keyboard_listener: Keyboard listener started
+2026-02-24 23:05:42,311 [INFO] tray_app: Tray app started
+2026-02-24 23:05:49,995 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 23:05:51,293 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 23:18:08,767 [INFO] prompt_loader: Prompts loaded: 2
+2026-02-24 23:18:08,768 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:18:08,768 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:30:37,264 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+b
+2026-02-24 23:30:38,501 [INFO] typer_engine: Clean Code Prompt
+2026-02-24 23:30:44,203 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+d
+2026-02-24 23:30:45,267 [INFO] typer_engine: Debug Prompt
+2026-02-24 23:32:28,367 [INFO] prompt_loader: Prompts loaded: 3
+2026-02-24 23:32:28,369 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:32:28,369 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:32:28,370 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+c
+2026-02-24 23:32:29,372 [INFO] prompt_loader: Prompts loaded: 3
+2026-02-24 23:32:29,372 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+b
+2026-02-24 23:32:29,372 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+d
+2026-02-24 23:32:29,374 [INFO] keyboard_listener: Registered shortcut: ctrl+alt+c
+2026-02-24 23:32:32,251 [INFO] keyboard_listener: Shortcut pressed: ctrl+alt+c
+2026-02-24 23:32:32,399 [INFO] typer_engine: Debug Prompt
+2026-02-24 23:32:55,810 [INFO] main: Shutting down
+2026-02-24 23:32:55,811 [INFO] keyboard_listener: Keyboard listener stopped
